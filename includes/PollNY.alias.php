@@ -115,22 +115,32 @@ $specialPageAliases['nl'] = [
 	'ViewPoll' => [ 'PeilingWeergeven' ],
 ];
 
-/** Simplified Chinese (中文（简体）‎) */
+/** Chinese (中文) */
+$specialPageAliases['zh'] = [
+	'AdminPoll' => [ 'AdminPoll' ],
+	'CreatePoll' => [ 'CreatePoll' ],
+	'PollAjaxUpload' => [ 'PollAjaxUpload' ],
+	'RandomPoll' => [ 'RandomPoll' ],
+	'UpdatePoll' => [ 'UpdatePoll' ],
+	'ViewPoll' => [ 'ViewPoll' ],
+];
+
+/** Simplified Chinese (中文（简体）) */
 $specialPageAliases['zh-hans'] = [
 	'AdminPoll' => [ '管理员投票' ],
 	'CreatePoll' => [ '创建投票' ],
-	'PollAjaxUpload' => [ '投票Ajax上传' ],
+	'PollAjaxUpload' => [ '投票AJAX上传' ],
 	'RandomPoll' => [ '随机投票' ],
 	'UpdatePoll' => [ '更新投票' ],
 	'ViewPoll' => [ '查看投票' ],
 ];
 
-/** Traditional Chinese (中文（繁體）‎) */
+/** Traditional Chinese (中文（繁體）) */
 $specialPageAliases['zh-hant'] = [
 	'AdminPoll' => [ '管理員投票' ],
 	'CreatePoll' => [ '建立投票' ],
-	'PollAjaxUpload' => [ '投票_Ajax_上傳' ],
+	'PollAjaxUpload' => [ '投票AJAX上傳', '投票_AJAX_上傳' ],
 	'RandomPoll' => [ '隨機投票' ],
-	'UpdatePoll' => [ '覆寫投票' ],
+	'UpdatePoll' => [ '更新投票', '覆寫投票' ],
 	'ViewPoll' => [ '檢視投票' ],
 ];
