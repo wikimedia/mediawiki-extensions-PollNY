@@ -9,7 +9,8 @@
 			"Macofe",
 			"Ovruni",
 			"Ryo567",
-			"SRuizR"
+			"SRuizR",
+			"No se"
 		]
 	},
 	"adminpoll": "Gestionar encuestas",
@@ -65,6 +66,7 @@
 	"poll-flag-poll": "Marcar encuesta",
 	"poll-hash": "# no es un carácter válido para una pregunta de la encuesta.",
 	"poll-image-label": "Añadir una imagen",
+	"poll-image-picker-launch-button": "Usar una imagen existente",
 	"poll-image-picker-select": "Seleccionar",
 	"poll-instructions": "Haz una pregunta para la encuesta, escribe algunas respuestas y pulsa el botón \"{{int:poll-create-button}}\". ¡Es fácilǃ",
 	"poll-js-action-complete": "Se ha completado la acción.",
